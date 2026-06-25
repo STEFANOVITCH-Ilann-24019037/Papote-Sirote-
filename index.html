@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Papote Sirote – Café · Rognac</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav class="nav" id="nav">
+            <div class="nav__brand">
+                <img
+                    src="images/logo.jpg"
+                    alt="Papote Sirote"
+                    class="nav__logo"
+                />
+                <span class="nav__name">Papote Sirote</span>
+            </div>
+            <button
+                class="nav__toggle"
+                id="navToggle"
+                aria-label="Menu"
+                aria-expanded="false"
+            >
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav__links" id="navLinks">
+                <a href="#menu" class="nav__link">Menu</a>
+                <a href="#about" class="nav__link">Notre histoire</a>
+                <a href="#gallery" class="nav__link">Galerie</a>
+                <a href="#location" class="nav__link">Nous trouver</a>
+            </div>
+        </nav>
+
+        <main>
+            <section class="hero" id="hero">
+                <div class="hero__ring hero__ring--lg"></div>
+                <div class="hero__ring hero__ring--sm"></div>
+                <img src="images/logo.jpg" alt="" class="hero__logo" />
+                <div class="hero__tagline">
+                    <span class="hero__line"></span>
+                    <span class="hero__sub"
+                        >Café · Petite restauration · Rognac</span
+                    >
+                    <span class="hero__line"></span>
+                </div>
+                <h1 class="hero__title">Papote<br />Sirote</h1>
+                <p class="hero__desc">
+                    Venez papoter, venez siroter,<br />venez comme vous êtes.
+                </p>
+                <div class="hero__cta">
+                    <a href="#menu" class="btn btn--primary">Voir la carte</a>
+                    <a href="#location" class="btn btn--outline"
+                        >Nous trouver</a
+                    >
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <div class="about__inner">
+                    <div class="about__text">
+                        <div class="section-label">
+                            <span class="section-label__line"></span>
+                            <span class="section-label__text"
+                                >Notre histoire</span
+                            >
+                        </div>
+                        <h2 class="about__title">
+                            Un café<br />de quartier,<br />une âme locale.
+                        </h2>
+                        <p class="about__body">
+                            Papote Sirote, c'est un coin de rue où l'on pose ses
+                            sacs et son esprit. Né de l'envie de créer un lieu
+                            de vie simple et sincère au cœur de Rognac, notre
+                            café vous accueille comme à la maison.
+                        </p>
+                        <p class="about__body">
+                            Ici, les cafés se savourent sans se presser, les
+                            conversations s'étirent sans regarder l'heure, et
+                            chaque passage devient une habitude que l'on chérit.
+                        </p>
+                        <blockquote class="about__quote">
+                            « Venez comme vous êtes. »
+                        </blockquote>
+                    </div>
+                    <div class="about__image">
+                        <div class="about__image-caption">
+                            <p class="about__image-label">Espace photo</p>
+                            <p class="about__image-text">Notre intérieur</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu" id="menu">
+                <div class="menu__header">
+                    <div class="section-label section-label--light">
+                        <span class="section-label__line"></span>
+                        <span class="section-label__text">La carte</span>
+                    </div>
+                    <h2 class="menu__title">Ce que l'on sert.</h2>
+                </div>
+                <div class="menu__body">
+                    <div class="menu__grid">
+                        <div class="menu-cat">
+                            <div class="menu-cat__header">
+                                <h3 class="menu-cat__name">Boissons Chaudes</h3>
+                            </div>
+                            <ul class="menu-cat__list">
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Café filtre</span
+                                    ><span class="menu-item__price"
+                                        >2,00 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name">Expresso</span
+                                    ><span class="menu-item__price"
+                                        >2,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name">Cortado</span
+                                    ><span class="menu-item__price"
+                                        >3,00 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Flat White</span
+                                    ><span class="menu-item__price"
+                                        >4,00 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Latte maison</span
+                                    ><span class="menu-item__price"
+                                        >4,20 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Thé &amp; infusions</span
+                                    ><span class="menu-item__price"
+                                        >3,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item menu-item--last">
+                                    <span class="menu-item__name"
+                                        >Chocolat chaud</span
+                                    ><span class="menu-item__price"
+                                        >4,50 €</span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-cat">
+                            <div class="menu-cat__header">
+                                <h3 class="menu-cat__name">
+                                    Boissons Fraîches
+                                </h3>
+                            </div>
+                            <ul class="menu-cat__list">
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Limonade du marché</span
+                                    ><span class="menu-item__price"
+                                        >4,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Iced Latte</span
+                                    ><span class="menu-item__price"
+                                        >4,80 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name">Kombucha</span
+                                    ><span class="menu-item__price"
+                                        >4,80 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Smoothie du jour</span
+                                    ><span class="menu-item__price"
+                                        >5,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Eau de source</span
+                                    ><span class="menu-item__price"
+                                        >1,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item menu-item--last">
+                                    <span class="menu-item__name"
+                                        >Jus frais du jour</span
+                                    ><span class="menu-item__price"
+                                        >4,20 €</span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-cat">
+                            <div class="menu-cat__header">
+                                <h3 class="menu-cat__name">
+                                    Petite Restauration
+                                </h3>
+                            </div>
+                            <ul class="menu-cat__list">
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Toast avocat &amp; herbes</span
+                                    ><span class="menu-item__price"
+                                        >7,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Bagel du moment</span
+                                    ><span class="menu-item__price"
+                                        >9,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Salade fraîcheur</span
+                                    ><span class="menu-item__price"
+                                        >9,00 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Gâteau du jour</span
+                                    ><span class="menu-item__price"
+                                        >4,50 €</span
+                                    >
+                                </li>
+                                <li class="menu-item">
+                                    <span class="menu-item__name"
+                                        >Planche apéro</span
+                                    ><span class="menu-item__price"
+                                        >13,00 €</span
+                                    >
+                                </li>
+                                <li class="menu-item menu-item--last">
+                                    <span class="menu-item__name"
+                                        >Formule du midi</span
+                                    ><span class="menu-item__price"
+                                        >12,00 €</span
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="menu__note">
+                        Carte susceptible d'évoluer selon les saisons · Produits
+                        locaux &amp; artisanaux
+                    </p>
+                </div>
+            </section>
+
+            <section class="gallery" id="gallery">
+                <div class="gallery__inner">
+                    <div class="section-label section-label--light">
+                        <span class="section-label__line"></span>
+                        <span class="section-label__text">Galerie</span>
+                    </div>
+                    <h2 class="gallery__title">L'ambiance.</h2>
+                    <div class="gallery__grid">
+                        <div class="gallery__item">
+                            <span class="gallery__label">L'entrée</span>
+                        </div>
+                        <div class="gallery__item gallery__item--mid">
+                            <span class="gallery__label">Notre comptoir</span>
+                        </div>
+                        <div class="gallery__item gallery__item--dim">
+                            <span class="gallery__label">La terrasse</span>
+                        </div>
+                        <div class="gallery__item gallery__item--half">
+                            <span class="gallery__label">Nos créations</span>
+                        </div>
+                        <div class="gallery__item gallery__item--bright">
+                            <span class="gallery__label"
+                                >Moment de détente</span
+                            >
+                        </div>
+                        <div class="gallery__item gallery__item--dark">
+                            <span class="gallery__label">Ambiance du soir</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="location" id="location">
+                <div class="location__inner">
+                    <div class="location__info">
+                        <div class="section-label">
+                            <span class="section-label__line"></span>
+                            <span class="section-label__text"
+                                >Nous trouver</span
+                            >
+                        </div>
+                        <h2 class="location__title">
+                            Horaires<br />&amp; adresse.
+                        </h2>
+                        <div class="hours">
+                            <div class="hours__row">
+                                <span class="hours__day">Lundi</span>
+                                <span class="hours__time hours__time--closed"
+                                    >Fermé</span
+                                >
+                            </div>
+                            <div class="hours__row">
+                                <span class="hours__day">Mardi – Samedi</span>
+                                <span class="hours__time hours__time--open"
+                                    >8h30 – 18h00</span
+                                >
+                            </div>
+                            <div class="hours__row hours__row--last">
+                                <span class="hours__day">Dimanche</span>
+                                <span class="hours__time hours__time--closed"
+                                    >Fermé</span
+                                >
+                            </div>
+                        </div>
+                        <div class="address">
+                            <svg
+                                class="address__icon"
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path
+                                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                                ></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <p class="address__text">
+                                    102 Boulevard Jean Jaurès<br />13340 Rognac
+                                </p>
+                                <a
+                                    href="https://www.google.com/maps/place/Papote+Sirote/@43.4875934,5.2336107,21z/data=!4m6!3m5!1s0x12c9ef2016ceb573:0x77fb8f045f12e80!8m2!3d43.4876099!4d5.2336213!16s%2Fg%2F11z8q4y6_t?entry=ttu&g_ep=EgoyMDI2MDYyMy4wIKXMDSoASAFQAw%3D%3D"
+                                    target="_blank"
+                                    rel="noopener"
+                                    class="address__link"
+                                    >Ouvrir dans Google Maps →</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location__map">
+                        <svg
+                            class="location__map-grid"
+                            viewBox="0 0 480 360"
+                            preserveAspectRatio="xMidYMid slice"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <line
+                                x1="0"
+                                y1="90"
+                                x2="480"
+                                y2="90"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <line
+                                x1="0"
+                                y1="180"
+                                x2="480"
+                                y2="180"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <line
+                                x1="0"
+                                y1="270"
+                                x2="480"
+                                y2="270"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <line
+                                x1="120"
+                                y1="0"
+                                x2="120"
+                                y2="360"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <line
+                                x1="240"
+                                y1="0"
+                                x2="240"
+                                y2="360"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <line
+                                x1="360"
+                                y1="0"
+                                x2="360"
+                                y2="360"
+                                stroke="rgba(255,255,255,.07)"
+                                stroke-width="1"
+                            />
+                            <rect
+                                x="170"
+                                y="0"
+                                width="16"
+                                height="360"
+                                fill="rgba(255,255,255,.05)"
+                            />
+                            <rect
+                                x="0"
+                                y="160"
+                                width="480"
+                                height="14"
+                                fill="rgba(255,255,255,.05)"
+                            />
+                        </svg>
+                        <div class="location__map-pin">
+                            <div class="location__dot"></div>
+                            <div class="location__popup">
+                                <p class="location__popup-name">
+                                    Papote Sirote
+                                </p>
+                                <p class="location__popup-addr">
+                                    102 Bd Jean Jaurès, Rognac
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__brand">
+                <img src="images/logo.jpg" alt="" class="footer__logo" />
+                <span class="footer__name">Papote Sirote</span>
+            </div>
+            <p class="footer__copy">© 2025 Papote Sirote · Rognac</p>
+            <a
+                href="https://www.instagram.com/papote.sirote"
+                traget="_blank"
+                class="footer__social"
+                aria-label="Instagram"
+            >
+                <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                >
+                    <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="20"
+                        rx="5"
+                        ry="5"
+                    ></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle
+                        cx="17.5"
+                        cy="6.5"
+                        r="1"
+                        fill="currentColor"
+                        stroke="none"
+                    ></circle>
+                </svg>
+                Instagram
+            </a>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
